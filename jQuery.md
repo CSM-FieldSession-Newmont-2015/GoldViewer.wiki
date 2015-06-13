@@ -1,0 +1,1 @@
+jQuery is a JavaScript library that includes much of our needed functionality. It has methods to load a JSON file and to easily create buttons and menus. This makes it simple for us to create a full featured user interface.
