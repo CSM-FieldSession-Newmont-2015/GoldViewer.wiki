@@ -10,7 +10,7 @@
 3. The application represents drill survey data using lines and mineral data using cylinders. These are both easy to render with three.js. The cylinders are  drawn on a coordinate plane with the axis scale labeled. A topographical map of the area is overlayed. This data will be obtained by querying an external database.
 
 4. Once the view has been added to the screen, the application overlays an interface to help the user interact with the data. Individual components of the interface include:
-* Controls to allow the user to pan, rotate, and zoom on the data
-* A file menu to let the user select other drill sites to view
-* An area that allows the user to change the type of mineral they are viewing
-* A slider that changes the cutoff concentration of the given material, in case they are only interested in large deposits.
+ * Controls to allow the user to pan, rotate, and zoom on the data
+ * A file menu to let the user select other drill sites to view
+ * An area that allows the user to change the type of mineral they are viewing
+ * A slider that changes the cutoff concentration of the given material, in case they are only interested in large deposits.
