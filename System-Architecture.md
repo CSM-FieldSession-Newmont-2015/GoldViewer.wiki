@@ -1,9 +1,9 @@
 1. Newmont gathers data from drill sites and use their own internal and open source software to translate it into JSON which is easily loaded by our program. The data in this file includes:
 
-* Coordinates of the drill site
-* Local coordinates of the individual survey holes, including the downhole locations (The surveys are often not straight holes)
-* Types of minerals found in each of the holes
-* Concentrations of given minerals at each depth
+ * Coordinates of the drill site
+ * Local coordinates of the individual survey holes, including the downhole locations (The surveys are often not straight holes)
+ * Types of minerals found in each of the holes
+ * Concentrations of given minerals at each depth
 
 2. Almost everything in the application depends on data being loaded, so the first thing the application does when the page is loaded is to load the JSON data. The application uses a synchronous ajax call to retrieve the JSON file(s) from the Newmont servers. We use a JavaScript object, MiningProperty, to represent the details of the property in a format which is easier to pass to the rendering engine - for example, storing points as a threejs THREE.Vector3 object, instead of an array (as is done in the JSON).
 
