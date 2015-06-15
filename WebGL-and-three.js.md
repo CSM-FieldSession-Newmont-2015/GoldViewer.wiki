@@ -4,7 +4,7 @@ WebGL is an exciting new technology supported by all modern web browsers which g
 
 Unfortunately, OpenGL is notorious for its [boilerplate](https://en.wikipedia.org/wiki/OpenGL_Utility_Toolkit). Rendering something as simple as a rotating cube requires a significant amount of reading and math. WebGL doesn't fare much better.
 
-Fortunately, we have [threejs](http://threejs.org/). Three.js is a javascript library which handles most of the boilerplate for a WebGL application. It hides all of the routine math (like matrix transformations and rotating models) behind an intuitive interface, which makes a simple cube-rotating application [much more manageable](http://learningthreejs.com/data/lets_do_a_cube/docs/lets_do_a_cube.html) to someone new to computer graphics. It is because of this ease-of-use that all of our graphics code is done through three.js.
+Fortunately, we have [threejs](http://threejs.org/). Three.js is a javascript library which handles most of the boilerplate for a WebGL application. It hides all of the routine math (like matrix transformations and rotating models) behind an intuitive interface, which makes a simple cube-rotating application [much more manageable](http://jsfiddle.net/patvrorq/) to someone new to computer graphics. It is because of this ease-of-use that all of our graphics code is done through three.js.
 
 ## Requirements
 
