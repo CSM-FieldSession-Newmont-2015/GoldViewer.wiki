@@ -1,6 +1,6 @@
 # What If We Had More Time?
 
-## Geometry Instancing
+## <a name="instancing"></a>Geometry Instancing
 
 Often in graphics, we want to render the same shape or mesh multiple times, but with slight modifications. Popular examples are trees, rocks, and other background objects. Instead of loading the geometries over and over again, we load the base mesh once and use [geometry instancing](https://en.wikipedia.org/wiki/Geometry_instancing) to reuse that mesh with differences.
 
